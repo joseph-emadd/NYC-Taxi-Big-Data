@@ -35,6 +35,21 @@ Apache Spark is used to:
 
 The cleaned dataset is stored in HDFS.
 
+#### Data cleaning results
+
+| Step | Records |
+| ---- | ------- |
+| Original trips | 4,090,836 |
+| Invalid trip distance | 113,031 |
+| Invalid timestamps | 52,063 |
+| Invalid fare amount | 17,182 |
+| Invalid total amount | 15,545 |
+| Invalid passenger count | 12,533 |
+| **Removed in total** | **191,160 (4.7%)** |
+| **Clean trips** | **3,899,676** |
+
+A trip can fail more than one check, so the invalid counts add up to more than the total removed. The average trip in the clean data lasts about 19 minutes.
+
 ### Real-Time Processing
 
 Kafka is used to simulate real-time taxi trip data.
